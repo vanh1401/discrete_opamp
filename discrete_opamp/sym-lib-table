@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "2N7002DW")(type "KiCad")(uri "${KIPRJMOD}/model/2N7002DW/2N7002DW.kicad_sym")(options "")(descr ""))
+)

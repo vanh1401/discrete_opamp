@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP 2N7002DW
+D Low On-Resistance; Fast Switching Speed; Ultra-Small Surface Mount Package; Dual N-Channel MOSFET; Low Input/Output Leakage; Low Input Capacitance; Low Gate Threshold Voltage
+K
+F https://www.onsemi.com/pub/Collateral/2N7002DW-D.PDF
+$ENDCMP
+#
+#End Doc Library
